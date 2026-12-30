@@ -23,7 +23,7 @@ This repository collects all CS375 semester work in one place, as requested for 
 | **A2** – Restaurant App with Node.js/Express + MongoDB backend | [`A2/`](A2/) | ✅ |
 | **A1** – Restaurant App (React Native / Expo frontend) | [`A1/`](A1/) | ✅ |
 
-Semester project demo video (AALA Wraps): LINK
+Semester project demo video (AALA Wraps): https://youtube.com/shorts/rJI0rMXLJmI
 
 Main app repository (A1 + A2 code): https://github.com/ShehrozAhmad416/restaurant-app-mvp
 
