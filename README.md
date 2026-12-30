@@ -18,7 +18,6 @@ This repository collects all CS375 semester work in one place, as requested for 
 | ├ Project code | [`Semester-Project/02-Code/`](Semester-Project/02-Code/) | ⏳ |
 | ├ APK | [`Semester-Project/03-APK/`](Semester-Project/03-APK/) | ⏳ |
 | └ Client Satisfaction Form (filled by client) | [`Semester-Project/04-Client-Satisfaction-Form/`](Semester-Project/04-Client-Satisfaction-Form/) | ⏳ |
-| **A4** – Freelance bids | [`A4/`](A4/) | ⏳ |
 | **A3** – Find a real business, pitch, build the app (group: with M. Qasim Tanveer 9640) | [`A3/`](A3/) | ⏳ |
 | **A2** – Restaurant App with Node.js/Express + MongoDB backend | [`A2/`](A2/) | ✅ |
 | **A1** – Restaurant App (React Native / Expo frontend) | [`A1/`](A1/) | ✅ |

@@ -13,19 +13,19 @@ Group of two: Shehroz Ahmad (9362) and M. Qasim Tanveer (9640)
 | How customers order/book now | | | |
 | One real problem (from reviews) | | | |
 
-**Chosen business and why (5–6 lines):** _…_
+**Chosen business:** AALA Wraps (AL Razaq Traders), Satellite Town, Rawalpindi — laptop skins, stickers and decals. Orders come through social-media DMs with no record of requests or prices; an app that collects complete quote requests and tracks orders fits this business well. _(Add the owner's own words.)_
 
 ## Part B – Pitch (3 marks)
-- One-page pitch: [`pitch.pdf`](pitch.pdf)
+- One-page pitch: [`A3_Pitch_AALA_Wraps.pdf`](A3_Pitch_AALA_Wraps.pdf)
 - Proof of pitch (WhatsApp/email screenshot or visit photo): `proof/`
 - What the owner said: _…_
 
 ## Part C – Build the app (4 marks)
-- Code: _link (or see `../Semester-Project/02-Code/`)_
+- Code: https://github.com/ShehrozAhmad416/aala-wraps-app
 - Owner's feedback on the demo: _…_
 
 ## 5-slide client presentation
-[`A3_Client_Pitch.pptx`](A3_Client_Pitch.pptx): client acquisition, client needs, proposed solution, team roles, payment discussion.
+[`A3_Client_Pitch_AALA_Wraps.pptx`](A3_Client_Pitch_AALA_Wraps.pptx): client acquisition, client needs, proposed solution, team roles, payment discussion.
 
 ## Team roles
 | Member | Role |
